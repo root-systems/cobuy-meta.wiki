@@ -2,6 +2,7 @@ agents (people and groups)
 
 - i want to find contact details for others in the group
 - i want to create, read, update, delete myself and other members
+- i want to invite someone to the group (add to waitlist)
 
 suppliers
 
@@ -10,6 +11,9 @@ suppliers
 - i want to update a supplier's details (email address, delivery instructions)
 - i want to see if there's been any significant price changes with a supplier
 - i want to request a new item or new supplier
+- as a supplier, i want to give a new coop access to my inventory and price list
+- as a supplier, i want to be able to have different products and prices available to different groups
+- as a supplier, i want to be able to update my stock levels for all/each group
 
 ordering
 
@@ -56,6 +60,15 @@ events
 - i want to create an event for my group (co-op barbeque)
 
 ---
+
+order prerequisites:
+
+- sign up for cobuy
+- establish relationship with supplier
+- upload/input product + price list
+- input supplier details (incl. contact details, relationship holder, shipping details, other notes, payment terms)
+- add members to group and give permissions to other admins
+- 
 
 order "status":
 
