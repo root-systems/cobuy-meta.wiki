@@ -77,9 +77,9 @@ order "status":
 2. after facilitator clicks 'go live' and before individual intent phase completes
 3. after individual intent phase completes and before group commitment is finalized
 4. after group commitment is finalized and before money is paid
-5. after money is paid and before invoice is sent to supplier
-6. after invoice is sent to supplier and before it is acknowledged
-7. after invoice is acknowledged and before shipment is received
+5. after money is paid and before order is sent to supplier
+6. after order is sent to supplier and before it is acknowledged
+7. after order is acknowledged and before shipment is received
 8. after shipment is received and before shipment is accounted
 9. after shipment is accounted and before shipment is divided
 10. after shipment is divided and before shipment is packed
