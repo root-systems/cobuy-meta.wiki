@@ -20,6 +20,7 @@ ordering
 - i want to order something
 - i want to review my order and adjust depending on the group's orders
 - i want to delete my order
+- i want to see how much i've spent so far as i am ordering, (including freight + gst + fees?)
 - i want to know how frequently an order happens, so i know how much i should order this time
 - i want to see what the order is up to, in case i need to hustle people to order if we want to meet the minimum order
 - i want to see what i should expect after the orders been tweaked
@@ -68,7 +69,7 @@ order prerequisites:
 - upload/input product + price list
 - input supplier details (incl. contact details, relationship holder, shipping details, other notes, payment terms)
 - add members to group and give permissions to other admins
-- 
+
 
 order "status":
 
