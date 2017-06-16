@@ -51,8 +51,7 @@ example: a carton of 12 eggs
 
 ## Offering
 
-- offerings
-- resource(Type) 
+- resource(Type)
 - priceSpecifications
 
 ### PriceSpecification
@@ -60,3 +59,32 @@ example: a carton of 12 eggs
 - minimum
 - price
 - currency
+
+## Order
+
+- offerings
+- intents
+- plans
+
+### OrderIntent
+
+unique per agent, order, resource(Type)
+
+- agent
+- order
+- resource(Type)
+- desiredQuantity
+- minimumQuantity
+- maximumQuantity
+
+### OrderPlan
+
+unique per agent, order, resource(Type)
+
+- agent
+- order
+- offering
+- resource(Type)
+- quantity
+
+## Workflow
