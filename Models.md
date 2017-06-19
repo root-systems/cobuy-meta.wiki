@@ -87,4 +87,22 @@ unique per agent, order, resource(Type)
 - resource(Type)
 - quantity
 
-## Workflow
+## Task
+
+### TaskRecipe
+
+- name
+- description
+- tasks
+
+### TaskPlan
+
+- taskRecipe
+- agent
+- due date (or range)
+
+### TaskWork
+
+- taskPlan
+- agent
+- done date (or range)
