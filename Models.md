@@ -93,16 +93,17 @@ unique per agent, order, resource(Type)
 
 - name
 - description
+- agent (owner)
 - tasks
 
 ### TaskPlan
 
 - taskRecipe
-- agent
+- agent (assignee)
 - due date (or range)
 
 ### TaskWork
 
 - taskPlan
-- agent
+- agent (actor)
 - done date (or range)
