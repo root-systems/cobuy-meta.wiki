@@ -9,7 +9,8 @@
 
 - name
 - description
-- image
+- avatar (image)
+- banner (image)
 
 ### AgentCredential
 
